@@ -1,3 +1,3 @@
 # Introduction
 
-1) Installing AnnouncerPlus
+* [Home](https://github.com/AzortisCode/AnnouncerPlus/wiki/)
